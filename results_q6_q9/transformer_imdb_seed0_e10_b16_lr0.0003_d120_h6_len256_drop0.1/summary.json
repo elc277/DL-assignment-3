@@ -1,0 +1,23 @@
+{
+  "dataset": "imdb",
+  "model": "transformer",
+  "epochs": 10,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "emb_dim": 120,
+  "heads": 6,
+  "max_length": 256,
+  "dropout": 0.1,
+  "clip": 1.0,
+  "seed": 0,
+  "device": "cuda",
+  "threads": 4,
+  "output": "results_q6_q9",
+  "save_model": false,
+  "train_size": 20000,
+  "val_size": 5000,
+  "trainable_parameters": 12485642,
+  "best_accuracy": 0.8584,
+  "best_epoch": 10,
+  "final_accuracy": 0.8584
+}

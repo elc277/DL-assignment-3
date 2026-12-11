@@ -1,0 +1,20 @@
+{
+  "dataset": "imdb_synth",
+  "model": "simple",
+  "epochs": 6,
+  "batch_size": 256,
+  "lr": 0.001,
+  "emb_dim": 60,
+  "heads": 6,
+  "max_length": 256,
+  "dropout": 0.1,
+  "clip": 0.0,
+  "seed": 0,
+  "device": "cpu",
+  "threads": 2,
+  "output": "cpu_pilot",
+  "save_model": false,
+  "train_size": 25000,
+  "val_size": 25000,
+  "trainable_parameters": 4442
+}

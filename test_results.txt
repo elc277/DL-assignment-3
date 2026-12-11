@@ -1,0 +1,12 @@
+test_all_padding (__main__.ModelTests.test_all_padding) ... ok
+test_attention_shape_and_gradients (__main__.ModelTests.test_attention_shape_and_gradients) ... ok
+test_batch (__main__.ModelTests.test_batch) ... ok
+test_causal_attention (__main__.ModelTests.test_causal_attention) ... ok
+test_classifiers_and_padding (__main__.ModelTests.test_classifiers_and_padding) ... ok
+test_matches_torch_reference (__main__.ModelTests.test_matches_torch_reference) ... ok
+test_position_ablation_and_block (__main__.ModelTests.test_position_ablation_and_block) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.097s
+
+OK

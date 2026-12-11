@@ -1,0 +1,4 @@
+dataset,model,seed,epochs,batch_size,lr,emb_dim,heads,max_length,dropout,device,best_epoch,best_accuracy,final_accuracy
+imdb,full,0,5,16,0.001,300,6,256,0.1,cuda,2,0.8746,0.852
+imdb,simple,0,5,16,0.001,300,6,256,0.1,cuda,2,0.837,0.8244
+imdb,transformer,0,10,16,0.0003,120,6,256,0.1,cuda,10,0.8584,0.8584

@@ -1,0 +1,11 @@
+dataset,model,seed,epochs,batch_size,lr,emb_dim,heads,max_length,dropout,device,best_epoch,best_accuracy,final_accuracy
+imdb_synth,full,0,6,256,0.001,60,6,256,0.1,cpu,2,1.0,1.0
+xor,full,0,8,256,0.001,60,6,256,0.1,cpu,1,1.0,1.0
+xor,no_position,0,4,256,0.003,60,6,256,0.1,cpu,1,0.7498,0.7498
+xor,no_position,0,8,256,0.001,60,6,256,0.1,cpu,1,0.7498,0.7498
+xor,no_position,1,4,256,0.001,60,6,256,0.1,cpu,2,0.75012,0.75012
+xor,position,0,4,256,0.003,60,6,256,0.1,cpu,1,1.0,1.0
+xor,position,0,8,256,0.001,60,6,256,0.1,cpu,2,1.0,1.0
+xor,position,1,4,256,0.001,60,6,256,0.1,cpu,2,1.0,1.0
+imdb_synth,simple,0,6,256,0.001,60,6,256,0.1,cpu,3,0.67852,0.49688
+xor,simple,0,8,256,0.001,60,6,256,0.1,cpu,1,0.7498,0.7498
