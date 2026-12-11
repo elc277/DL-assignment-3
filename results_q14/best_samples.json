@@ -1,0 +1,16 @@
+[
+  {
+    "step": 50000,
+    "temperature": 0.7,
+    "prompt": " . the gorgeous ",
+    "continuation": "mouse walked ( while a businessman walks ( for the lawyer ) . the busy man walks for a systematic businessman . a busy businesswoman walks ( but the quick bunny went but a dog ran while a judge runs ( but the synthetic person hiked but a mo",
+    "reference_continuation": "judge walks ( but the bunny hiked but a systematic person runs ( on the dog ) impatiently briefly ) . the reluctant woman ran ( while the dog hiked ) . a teacher runs to the dog quickly . the quick bear went . a bear ran ( but a nice lawyer"
+  },
+  {
+    "step": 50000,
+    "temperature": 1.0,
+    "prompt": " . the gorgeous ",
+    "continuation": "mouse ran ( while a reluctant lawyer walked but the businessman goes ( to a synthetic teacher ) . a systematic engineer ran ( while the engaged woman walked . a spectacular judge runs ( while the person walks ( while a person hiked but a mo",
+    "reference_continuation": "judge walks ( but the bunny hiked but a systematic person runs ( on the dog ) impatiently briefly ) . the reluctant woman ran ( while the dog hiked ) . a teacher runs to the dog quickly . the quick bear went . a bear ran ( but a nice lawyer"
+  }
+]
