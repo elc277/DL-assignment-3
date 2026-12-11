@@ -1,0 +1,12 @@
+test_backward (__main__.TestAutoregressive.test_backward) ... ok
+test_batch_shape_dtype_and_contiguity (__main__.TestAutoregressive.test_batch_shape_dtype_and_contiguity) ... ok
+test_full_sequence_and_length_one (__main__.TestAutoregressive.test_full_sequence_and_length_one) ... ok
+test_invalid_length (__main__.TestAutoregressive.test_invalid_length) ... ok
+test_logits_shape (__main__.TestAutoregressive.test_logits_shape) ... ok
+test_no_future_information (__main__.TestAutoregressive.test_no_future_information) ... ok
+test_shifted_targets (__main__.TestAutoregressive.test_shifted_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.052s
+
+OK
